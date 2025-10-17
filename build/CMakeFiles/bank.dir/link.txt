@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/bank.dir/link.d CMakeFiles/bank.dir/main.cpp.o CMakeFiles/bank.dir/database.cpp.o CMakeFiles/bank.dir/bank_service.cpp.o -o bank  -lpqxx

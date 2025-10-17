@@ -1,0 +1,3 @@
+/home/sweepy/active_project/learning_cplus/bank-app/build/CMakeFiles/bank.dir
+/home/sweepy/active_project/learning_cplus/bank-app/build/CMakeFiles/edit_cache.dir
+/home/sweepy/active_project/learning_cplus/bank-app/build/CMakeFiles/rebuild_cache.dir
